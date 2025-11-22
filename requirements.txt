@@ -1,0 +1,15 @@
+# Python version (only for documentation; requirements.txt cannot enforce version)
+# Recommended: Python 3.8 or higher (Python 3.11.8 tested)
+
+# Core libraries
+opencv-python
+tensorflow
+keras
+numpy
+
+# YOLOv8 (via Ultralytics)
+# Note: ultralytics will automatically install torch (PyTorch)
+ultralytics
+
+# Streamlit (web app framework)
+streamlit
